@@ -1,0 +1,33 @@
+{
+  "model_type": "XGBRegressor",
+  "features": [
+    "Recency",
+    "Frequency",
+    "Monetary"
+  ],
+  "training_samples": 4702,
+  "test_samples": 1176,
+  "model_parameters": {
+    "n_estimators": 100,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8
+  },
+  "performance_metrics": {
+    "mae": 654.6132621122607,
+    "rmse": 7440.939360871524,
+    "mape": 37.1298187678745,
+    "r2": 0.8492853705173531
+  },
+  "training_date": "2025-09-15 09:52:29",
+  "data_info": {
+    "total_customers": 5878,
+    "date_range": "2009-12-01 07:45:00 to 2011-12-09 12:50:00",
+    "features_description": {
+      "Recency": "Days since last purchase",
+      "Frequency": "Number of unique invoices",
+      "Monetary": "Total purchase value"
+    }
+  }
+}
